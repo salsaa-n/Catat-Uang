@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:flutterfun/main.dart';
-import 'package:flutterfun/demos/actions_demo.dart';
-import 'package:flutterfun/demos/auth_forms_demo.dart';
-import 'package:flutterfun/demos/containment_demo.dart';
-import 'package:flutterfun/demos/selection_demo.dart';
-import 'package:flutterfun/demos/text_inputs_demo.dart';
-import 'package:flutterfun/demos/navigation_demo.dart';
+import 'package:catatuang_app/main.dart';
+import 'package:catatuang_app/demos/actions_demo.dart';
+import 'package:catatuang_app/demos/auth_forms_demo.dart';
+import 'package:catatuang_app/demos/containment_demo.dart';
+import 'package:catatuang_app/demos/selection_demo.dart';
+import 'package:catatuang_app/demos/text_inputs_demo.dart';
+import 'package:catatuang_app/demos/navigation_demo.dart';
 
 Widget host(Widget child) => MaterialApp(
   home: Scaffold(body: SingleChildScrollView(child: child)),
