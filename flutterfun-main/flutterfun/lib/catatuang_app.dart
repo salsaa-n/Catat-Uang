@@ -953,6 +953,7 @@ class _TransactionPageState extends State<_TransactionPage> {
         children: [
           Container(
             height: 70,
+            width: double.infinity,
             color: _paleBlue,
             child: Stack(
               alignment: Alignment.center,
@@ -1027,7 +1028,12 @@ class _TransactionPageState extends State<_TransactionPage> {
                           keyboardType: TextInputType.number,
                           inputFormatters: [_ThousandsSeparatorFormatter()],
                           decoration: const InputDecoration(
-                            hintText: '500.000',
+                            hintText: 'Masukkan Nominal',
+                            hintStyle: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.normal,
+                              color: Colors.black54,
+                            ),
                             border: InputBorder.none,
                             errorText: null,
                           ),
@@ -1370,9 +1376,9 @@ class _CategoryPageState extends State<_CategoryPage> {
       child: SingleChildScrollView(
         child: Column(
           children: [
-            const SizedBox(height: 42),
             Container(
               height: 67,
+              width: double.infinity,
               color: _paleBlue,
               child: Stack(
                 alignment: Alignment.center,
